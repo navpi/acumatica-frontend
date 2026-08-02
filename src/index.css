@@ -1,6 +1,8 @@
 @import "tailwindcss";
 @import "@heroui/styles";
-
+@plugin "@iconify/tailwind4" {
+  scale: 1.5;
+}
 :root,
 .light,
 .default,
